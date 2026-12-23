@@ -66,5 +66,4 @@ I participate in computational thinking and informatics championships to sharpen
 
 ## 📫 Get in Touch
 - **GitHub:** [@yumo-ymspace](https://github.com/yumo-ymspace)
-- **ZPortal:** [zportal.zhonghuasec.school](https://zportal.zhonghuasec.school)
-- **Email:** [yumo@ymspace.cloud](mailto:yumo@ymspace.cloud)
+- **Email:** [yumo@ymspace.dev](mailto:yumo@ymspace.dev)
